@@ -44,7 +44,8 @@ as a Window Capture source in OBS.
 
 Use an OBS Color Key filter with:
 
-`#00FF00`
+color :`#00FF00`(Green)
+Opacity: 72%
 
 See the README included with the Windows release for the full setup.
 
