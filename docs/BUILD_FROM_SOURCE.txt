@@ -1,0 +1,29 @@
+RVGL TELEMETRY v1.0.3 - SOURCE BUILD
+====================================
+
+This repository builds the standalone Windows application. Normal players only
+need the three files packaged in the release ZIP.
+
+BUILD
+-----
+Run scripts\BUILD_WINDOWS_RELEASE.bat from Windows (or directly via File
+Explorer). It uses RVGLTelemetry.spec in the repository root to build a
+single no-console dist\RVGLTelemetry.exe with the icon from assets\ and
+Windows version metadata from version_info.txt.
+
+RELEASE ZIP
+-----------
+After the build succeeds, run scripts\MAKE_PUBLIC_ZIP.bat.
+
+The public ZIP contains only:
+    RVGLTelemetry.exe
+    config.ini
+    README.txt
+
+Source modules (src\), tests (tests\), documentation (docs\), build scripts
+(scripts\), and assets (assets\) stay out of the player release archive.
+
+PYTHON
+------
+Python 3.11-3.13 is recommended for the build environment. Players do not
+need Python.
